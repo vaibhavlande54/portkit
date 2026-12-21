@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; worker-src 'self'; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      name="description"
+      content="Inspect and migrate mixed-language repositories on your own device with Portkit."
+    />
+    <title>Portkit · Migration workspace</title>
+    <link rel="stylesheet" href="ui.css" />
+    <link rel="icon" href="mark.svg" />
+  </head>
+  <body>
+    <header><nav id="nav" aria-label="Primary"></nav></header>
+    <main id="app" tabindex="-1"><p>Loading Portkit…</p></main>
+    <input type="file" id="folder" multiple webkitdirectory hidden />
+    <input type="file" id="upload" multiple hidden />
+    <input type="file" id="outputFolder" multiple webkitdirectory hidden />
+    <dialog id="dialog"></dialog>
+    <div id="toast" role="status" hidden></div>
+    <noscript>Enable JavaScript to use the migration workspace.</noscript>
+    <script type="module" src="app.mjs"></script>
+  </body>
+</html>

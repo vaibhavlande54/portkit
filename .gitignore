@@ -1,0 +1,13 @@
+.env*
+.vercel/
+.openai/
+node_modules/
+__pycache__/
+*.pyc
+*.key
+*.pem
+*.log
+.DS_Store
+portkit-plan.json
+portkit-report.json
+.portkit*

@@ -1,0 +1,19 @@
+{
+  "name": "portkit-migrate",
+  "version": "2.0.0-beta.1",
+  "private": true,
+  "description": "Reviewable polyglot migrations on your own machine",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test tests/portkit.test.mjs",
+    "demo": "node bin/portkit.mjs plan examples/atlas-store",
+    "kit": "node tools/package.mjs",
+    "benchmark": "node tools/date-benchmark.mjs",
+    "parity": "node tools/parity.mjs"
+  }
+}
