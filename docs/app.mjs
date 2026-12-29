@@ -195,6 +195,7 @@ function home() {
     count = items.length
   app.innerHTML = `<div class="row heading"><div><h1>Migration workspace</h1><p>Choose how each language in your project should be converted.</p></div>
   <div class="row btns end">${button('Import GitHub', 'github', 'lgithub')}${button('Open project', 'open', 'folder-open', 'primary')}</div></div>
+  <section class="card pad row wrap" style="margin-bottom:16px;gap:12px"><div><h3>Portkit for Android</h3><small>Free beta · Android 8+ · 1.3 MB · MIT licensed</small></div><a class="btn row end" href="./Portkit-Android-beta.apk" download>${icon('download')} Download APK</a></section>
   <section class="hero"><div class="summary"><div class="row projectName">${icon('folder-closed')}<h2 class="ellipsis" title="${esc(name)}">${esc(name)}</h2><span class="badge">${example ? 'Example' : 'Local session'}</span></div>
   <div class="row stats">${count.toLocaleString()} files<span></span>${g.length} languages<span></span>${formatSize(total)}</div>
   <div class="stackbar">${g.map(([l, a]) => `<i style="flex:${a.length};background:${color(l)}"></i>`).join('')}</div>

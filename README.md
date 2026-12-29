@@ -4,6 +4,12 @@
 
 🚀 **[Launch the live Portkit demo](https://vaibhavlande54.github.io/portkit/)** — try the built-in atlas-store example in your browser, without an API key.
 
+📱 **[Download Portkit Android APK](https://vaibhavlande54.github.io/portkit/Portkit-Android-beta.apk)** (1.3 MB, Android 8+, free MIT-licensed beta). The [APK](docs/Portkit-Android-beta.apk) bundles the offline migration workspace and native file import/export. Signature and bundled migration tests verified; Android-device installation is not yet verified.
+
+SHA-256: `e3a618d5ffa346d3f8ba9bf037fbff209f379bc6f7047c03790cdee23dfb2256`
+
+Copyright © 2026 Vaibhav Lande. See [LICENSE](LICENSE).
+
 Plan the entire tree before changing a file. Migrate one language, leave another in place or route individual files differently. Run on a checkout, retain the original, then audit a separate output tree.
 
 | Path | What happens |
