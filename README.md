@@ -2,6 +2,8 @@
 
 **Local project migration for mixed repositories · 2.0 beta**
 
+🚀 **[Launch the live Portkit demo](https://vaibhavlande54.github.io/portkit/)** — try the built-in atlas-store example in your browser, without an API key.
+
 Plan the entire tree before changing a file. Migrate one language, leave another in place or route individual files differently. Run on a checkout, retain the original, then audit a separate output tree.
 
 | Path | What happens |
