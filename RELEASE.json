@@ -1,0 +1,26 @@
+{
+  "project": "Portkit",
+  "version": "2.0.0-beta.1",
+  "creator": "Vaibhav Lande",
+  "project_owner": "Vaibhav Lande",
+  "implementation": "AI-assisted",
+  "copyright": "Copyright © 2026 Vaibhav Lande (original project work)",
+  "license": "MIT",
+  "provenance_documented_on": "2026-12-30",
+  "update_scope": "Documentation and provenance only; existing version and application logic unchanged",
+  "previous_source_commit": "2773faafdec2eb5fc035fd76266bcee834719481",
+  "repository": "https://github.com/vaibhavlande54/portkit",
+  "live_url": "https://vaibhavlande54.github.io/portkit/",
+  "purpose": "Reviewable local project migration and fixture-based behavior comparison.",
+  "validation": [
+    "23 automated tests passed on Node.js 24.24.0 (npm test, 2026-12-30).",
+    "The published Android beta APK signature was previously verified; physical device installation has not been verified.",
+    "The previously published beta ZIP and APK are unchanged in this documentation update.",
+    "Fixture comparison reports captured response differences; it does not assert whole-project equivalence."
+  ],
+  "third_party_notices": "Bundled third-party components retain their respective licenses and notices, including vendor/ts-notices.txt. See the existing maintenance and security documents.",
+  "integrity_notice": "Copyright © 2026 Vaibhav Lande for original project work; MIT permits reuse under its terms. Third-party dependencies and data retain their own rights. Implementation was AI-assisted. Integrity hashes and Git history establish file identity and change history, not legal ownership registration or proof of unaided authorship.",
+  "source_manifest": "SOURCE-SHA256SUMS.txt",
+  "deployment_manifest": "docs/SHA256SUMS.txt",
+  "apk_sha256": "e3a618d5ffa346d3f8ba9bf037fbff209f379bc6f7047c03790cdee23dfb2256"
+}

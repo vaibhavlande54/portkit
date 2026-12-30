@@ -1,5 +1,7 @@
 # Portkit
 
+[Release information, citation and integrity records](RELEASE.md).
+
 **Created by [Vaibhav Lande](https://github.com/vaibhavlande54)** · Copyright © 2026 · MIT license.
 
 **Local project migration for mixed repositories · 2.0 beta**
