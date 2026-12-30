@@ -1,5 +1,7 @@
 # Portkit
 
+**Created by [Vaibhav Lande](https://github.com/vaibhavlande54)** · Copyright © 2026 · MIT license.
+
 **Local project migration for mixed repositories · 2.0 beta**
 
 🚀 **[Launch the live Portkit demo](https://vaibhavlande54.github.io/portkit/)** — try the built-in atlas-store example in your browser, without an API key.
